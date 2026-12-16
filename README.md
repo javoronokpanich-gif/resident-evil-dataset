@@ -97,11 +97,7 @@ print(df.groupby("category")["metacritic_score"].mean().round(1))
 
 ---
 
-## Подробное описание датасета (Dataset Card)
-
-Полная спецификация структуры, статистики, источников и ограничений датасета вынесена в отдельный файл **[DATASET_CARD.md](DATASET_CARD.md)**.
-
-### Краткая сводка для проверки
+## Краткая сводка для проверки
 - **Объём:** `89` записей (`1996–2026`), `16` признаков, `8` категорий релизов.
 - **Полнота данных:** в итоговой таблице нет дубликатов по `game_id`, все обязательные поля (`game_id`, `title`, `category`, `release_date`, `release_year`, `platforms`, `camera_perspective`, `engine`, `protagonists`, `user_rating`, `ratings_count`, `playtime_hours`, `is_remake`) заполнены на `100%`; `metacritic_score` заполнен для `83` из `89` записей (`6` пропусков `NaN` оставлены намеренно).
 - **Воспроизводимость и контроль качества:** сборка выполняется через `python run_pipeline.py`, правила целостности описаны в `src/validate.py` и проверяются автотестами `tests/test_dataset.py` (`pytest -v`).
