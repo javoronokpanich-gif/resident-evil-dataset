@@ -1,0 +1,90 @@
+game_id,title,category,release_date,platforms,camera_perspective,engine,protagonists,is_remake,steam_app_id,wikidata_qid,rawg_slug
+re-1996,Resident Evil,mainline,1996-03-22,PS1;PC;Sega Saturn,fixed_camera,Custom (Capcom),Chris Redfield;Jill Valentine,False,,Q202784,resident-evil-1996
+re-directors-cut-1997,Resident Evil: Director's Cut,remaster,1997-09-25,PS1;PS3;PSP;PS Vita;PS4;PS5,fixed_camera,Custom (Capcom),Chris Redfield;Jill Valentine,False,,Q202784,resident-evil-directors-cut
+re-saturn-1997,Resident Evil (Sega Saturn Port),port,1997-07-25,Sega Saturn,fixed_camera,Custom (Capcom),Chris Redfield;Jill Valentine,False,,,resident-evil-saturn
+re2-1998,Resident Evil 2,mainline,1998-01-21,PS1;PC;N64;Dreamcast;GameCube,fixed_camera,Custom (Capcom),Leon S. Kennedy;Claire Redfield,False,,Q205543,resident-evil-2
+re-directors-cut-ds-1998,Resident Evil: Director's Cut Dual Shock Ver.,remaster,1998-08-06,PS1,fixed_camera,Custom (Capcom),Chris Redfield;Jill Valentine,False,,,resident-evil-directors-cut-dual-shock
+re2-dual-shock-1998,Resident Evil 2: Dual Shock Ver.,remaster,1998-08-06,PS1;PS3;PSP;PS Vita,fixed_camera,Custom (Capcom),Leon S. Kennedy;Claire Redfield,False,,,resident-evil-2-dual-shock
+re3-nemesis-1999,Resident Evil 3: Nemesis,mainline,1999-09-22,PS1;PC;Dreamcast;GameCube,fixed_camera,Custom (Capcom),Jill Valentine;Carlos Oliveira,False,,Q206934,resident-evil-3-nemesis
+re2-n64-1999,Resident Evil 2 (Nintendo 64 Port),port,1999-10-31,N64,fixed_camera,Custom (Angel Studios),Leon S. Kennedy;Claire Redfield,False,,,resident-evil-2-n64
+re2-dc-1999,Resident Evil 2 (Dreamcast Port),port,1999-12-22,Dreamcast,fixed_camera,Custom (Capcom),Leon S. Kennedy;Claire Redfield,False,,,resident-evil-2-dreamcast
+re-survivor-2000,Resident Evil Survivor,spin-off,2000-01-27,PS1;PC,light_gun,Custom (TOSE),Ark Thompson,False,,Q1061547,resident-evil-survivor
+re-code-veronica-2000,Resident Evil - Code: Veronica,mainline,2000-02-03,Dreamcast,fixed_camera,Custom (Nextech),Claire Redfield;Chris Redfield,False,,Q656042,resident-evil-code-veronica
+re-code-veronica-x-2001,Resident Evil - Code: Veronica X,remaster,2001-03-22,Dreamcast;PS2;GameCube;PS3;Xbox 360;PS4,fixed_camera,Custom (Nextech),Claire Redfield;Chris Redfield,False,,Q656042,resident-evil-code-veronica-x
+re-survivor-2-2001,Resident Evil Survivor 2 - Code: Veronica,spin-off,2001-07-01,Arcade;PS2,light_gun,Custom (Namco),Claire Redfield;Steve Burnside,False,,Q2447228,resident-evil-survivor-2-code-veronica
+re-gaiden-2001,Resident Evil Gaiden,spin-off,2001-12-14,Game Boy Color,top_down,Custom (M4),Barry Burton;Leon S. Kennedy,False,,Q1337574,resident-evil-gaiden
+re-remake-2002,Resident Evil (2002 Remake),remake,2002-03-22,GameCube;Wii,fixed_camera,Custom (Capcom),Chris Redfield;Jill Valentine,True,,Q1145751,resident-evil-2002
+re-zero-2002,Resident Evil Zero,mainline,2002-11-12,GameCube;Wii,fixed_camera,Custom (Capcom),Rebecca Chambers;Billy Coen,False,,Q1050606,resident-evil-zero
+re-dead-aim-2003,Resident Evil: Dead Aim,spin-off,2003-02-13,PS2,over_the_shoulder,Custom (Cavia),Bruce McGivern;Fong Ling,False,,Q2085686,resident-evil-dead-aim
+re-outbreak-2003,Resident Evil Outbreak,spin-off,2003-12-11,PS2,fixed_camera,Custom (Capcom),Kevin Ryman;Alyssa Ashcroft;Yoko Suzuki,False,,Q1323154,resident-evil-outbreak
+re-outbreak-file2-2004,Resident Evil Outbreak: File #2,spin-off,2004-09-09,PS2,fixed_camera,Custom (Capcom),Kevin Ryman;Alyssa Ashcroft;Cindy Lennox,False,,Q2566745,resident-evil-outbreak-file-2
+re4-2005,Resident Evil 4,mainline,2005-01-11,GameCube;PS2;PC;Wii;PS3;Xbox 360;PS4;Xbox One;Nintendo Switch,over_the_shoulder,Custom (Capcom),Leon S. Kennedy;Ada Wong,False,,Q217123,resident-evil-4
+re4-ps2-2005,Resident Evil 4 (PS2 Port),port,2005-10-25,PS2,over_the_shoulder,Custom (Capcom),Leon S. Kennedy;Ada Wong,False,,,resident-evil-4-ps2
+re-deadly-silence-2006,Resident Evil: Deadly Silence,remaster,2006-01-19,Nintendo DS,fixed_camera,Custom (Capcom),Chris Redfield;Jill Valentine,False,,Q2528551,resident-evil-deadly-silence
+re4-wii-2007,Resident Evil 4: Wii Edition,remaster,2007-05-31,Wii;Wii U,over_the_shoulder,Custom (Capcom),Leon S. Kennedy;Ada Wong,False,,,resident-evil-4-wii-edition
+re-umbrella-chronicles-2007,Resident Evil: The Umbrella Chronicles,spin-off,2007-11-13,Wii;PS3,light_gun,Custom (Cavia),Chris Redfield;Jill Valentine;Albert Wesker,False,,Q1343347,resident-evil-the-umbrella-chronicles
+re-genesis-2008,Resident Evil: Genesis,spin-off,2008-01-18,Mobile (J2ME),top_down,J2ME Custom,Jill Valentine,False,,Q2345659,resident-evil-genesis
+re4-mobile-2008,Resident Evil 4: Mobile Edition,port,2008-02-01,iOS;Android;Zeebo,over_the_shoulder,Custom Mobile,Leon S. Kennedy,False,,Q3933349,resident-evil-4-mobile-edition
+re-degeneration-2008,Resident Evil: Degeneration (Mobile),spin-off,2008-12-18,iOS;N-Gage,over_the_shoulder,Custom Mobile,Leon S. Kennedy,False,,Q3933355,resident-evil-degeneration-mobile
+re5-2009,Resident Evil 5,mainline,2009-03-05,PS3;Xbox 360;PC;PS4;Xbox One;Nintendo Switch,over_the_shoulder,MT Framework,Chris Redfield;Sheva Alomar,False,21690,Q220263,resident-evil-5
+re5-versus-dlc-2009,Resident Evil 5: Versus Mode,dlc,2009-04-07,PS3;Xbox 360;PC;PS4;Xbox One,over_the_shoulder,MT Framework,Chris Redfield;Sheva Alomar;Jill Valentine,False,,,resident-evil-5-versus-mode
+re-uprising-2009,Resident Evil: Uprising,spin-off,2009-11-01,Mobile (J2ME),top_down,J2ME Custom,Claire Redfield;Leon S. Kennedy,False,,Q3933362,resident-evil-uprising
+re-darkside-chronicles-2009,Resident Evil: The Darkside Chronicles,spin-off,2009-11-17,Wii;PS3,light_gun,Custom (Cavia),Leon S. Kennedy;Claire Redfield;Jack Krauser,False,,Q1356488,resident-evil-the-darkside-chronicles
+re5-lost-in-nightmares-2010,Resident Evil 5: Lost in Nightmares,dlc,2010-02-17,PS3;Xbox 360;PC;PS4;Xbox One;Nintendo Switch,over_the_shoulder,MT Framework,Chris Redfield;Jill Valentine,False,,,resident-evil-5-lost-in-nightmares
+re5-desperate-escape-2010,Resident Evil 5: Desperate Escape,dlc,2010-03-03,PS3;Xbox 360;PC;PS4;Xbox One;Nintendo Switch,over_the_shoulder,MT Framework,Jill Valentine;Josh Stone,False,,,resident-evil-5-desperate-escape
+re5-gold-2010,Resident Evil 5: Gold Edition,remaster,2010-03-09,PS3;Xbox 360;PC;PS4;Xbox One;Nintendo Switch,over_the_shoulder,MT Framework,Chris Redfield;Sheva Alomar;Jill Valentine,False,21690,,resident-evil-5-gold-edition
+re-mercenaries-vs-2011,Resident Evil: Mercenaries Vs.,spin-off,2011-04-14,iOS,over_the_shoulder,MT Framework Mobile,Chris Redfield;Jill Valentine;Albert Wesker,False,,Q3933357,resident-evil-mercenaries-vs
+re-mercenaries-3d-2011,Resident Evil: The Mercenaries 3D,spin-off,2011-06-02,Nintendo 3DS,over_the_shoulder,MT Framework Mobile,Chris Redfield;Jill Valentine;HUNK;Claire Redfield,False,,Q2085680,resident-evil-the-mercenaries-3d
+re-revival-selection-2011,Resident Evil: Revival Selection,collection,2011-09-08,PS3;Xbox 360,over_the_shoulder,Custom (Capcom),Leon S. Kennedy;Claire Redfield;Chris Redfield,False,,Q2545721,resident-evil-revival-selection
+re-revelations-2012,Resident Evil: Revelations,spin-off,2012-01-26,Nintendo 3DS;PS3;Xbox 360;Wii U;PC;PS4;Xbox One;Nintendo Switch,over_the_shoulder,MT Framework,Jill Valentine;Chris Redfield;Parker Luciani,False,222480,Q1074427,resident-evil-revelations
+re-orc-2012,Resident Evil: Operation Raccoon City,spin-off,2012-03-20,PS3;Xbox 360;PC,over_the_shoulder,Slant Six Engine,Wolfpack Squad,False,209100,Q1074429,resident-evil-operation-raccoon-city
+re-orc-echo-six-1-2012,Resident Evil: Operation Raccoon City - Echo Six Expansion Pack 1,dlc,2012-05-15,PS3;Xbox 360;PC,over_the_shoulder,Slant Six Engine,Echo Six Squad,False,,,re-orc-echo-six-pack-1
+re-orc-echo-six-2-2012,Resident Evil: Operation Raccoon City - Echo Six Expansion Pack 2,dlc,2012-06-12,PS3;Xbox 360;PC,over_the_shoulder,Slant Six Engine,Echo Six Squad,False,,,re-orc-echo-six-pack-2
+re-chronicles-hd-2012,Resident Evil: Chronicles HD Collection,collection,2012-06-26,PS3,light_gun,Custom (Cavia),Leon S. Kennedy;Chris Redfield;Jill Valentine;Claire Redfield,False,,Q3933348,resident-evil-chronicles-hd-collection
+re6-2012,Resident Evil 6,mainline,2012-10-02,PS3;Xbox 360;PC;PS4;Xbox One;Nintendo Switch,over_the_shoulder,MT Framework,Leon S. Kennedy;Chris Redfield;Jake Muller;Ada Wong,False,221040,Q617954,resident-evil-6
+re-revelations-unveiled-2013,Resident Evil: Revelations Unveiled Edition,port,2013-05-21,PC;PS3;Xbox 360;Wii U,over_the_shoulder,MT Framework,Jill Valentine;Chris Redfield,False,222480,,resident-evil-revelations-unveiled-edition
+re4-uhd-2014,Resident Evil 4 Ultimate HD Edition,remaster,2014-02-27,PC,over_the_shoulder,Custom (Capcom),Leon S. Kennedy;Ada Wong,False,254700,,resident-evil-4-ultimate-hd-edition
+re-hd-remaster-2015,Resident Evil HD Remaster,remaster,2015-01-20,PC;PS3;PS4;Xbox 360;Xbox One;Nintendo Switch,fixed_camera,MT Framework,Chris Redfield;Jill Valentine,False,304240,,resident-evil-hd-remaster
+re-revelations-2-2015,Resident Evil: Revelations 2,spin-off,2015-02-24,PC;PS3;PS4;Xbox 360;Xbox One;PS Vita;Nintendo Switch,over_the_shoulder,MT Framework,Claire Redfield;Moira Burton;Barry Burton;Natalia Korda,False,287290,Q17984623,resident-evil-revelations-2
+re-rev2-the-struggle-2015,Resident Evil: Revelations 2 - The Struggle,dlc,2015-03-18,PC;PS3;PS4;Xbox 360;Xbox One;Nintendo Switch,over_the_shoulder,MT Framework,Moira Burton;Evgeny Rebic,False,,,re-revelations-2-the-struggle
+re-rev2-little-miss-2015,Resident Evil: Revelations 2 - Little Miss,dlc,2015-03-18,PC;PS3;PS4;Xbox 360;Xbox One;Nintendo Switch,over_the_shoulder,MT Framework,Natalia Korda,False,,,re-revelations-2-little-miss
+re0-hd-remaster-2016,Resident Evil 0 HD Remaster,remaster,2016-01-19,PC;PS3;PS4;Xbox 360;Xbox One;Nintendo Switch,fixed_camera,MT Framework,Rebecca Chambers;Billy Coen,False,339340,,resident-evil-0-hd-remaster
+re-origins-collection-2016,Resident Evil Origins Collection,collection,2016-01-19,PS4;Xbox One;Nintendo Switch,fixed_camera,MT Framework,Chris Redfield;Jill Valentine;Rebecca Chambers;Billy Coen,False,,,resident-evil-origins-collection
+umbrella-corps-2016,Umbrella Corps,spin-off,2016-06-21,PC;PS4,over_the_shoulder,Unity,3A-7,False,390340,Q21006684,umbrella-corps
+re7-2017,Resident Evil 7: Biohazard,mainline,2017-01-24,PC;PS4;Xbox One;PS5;Xbox Series X/S;Nintendo Switch;Nintendo Switch 2;iOS;macOS,first_person,RE Engine,Ethan Winters,False,418370,Q24578059,resident-evil-7-biohazard
+re7-vr-2017,Resident Evil 7: Biohazard VR Mode,vr,2017-01-24,PS4 (PSVR),first_person,RE Engine,Ethan Winters,False,,,resident-evil-7-vr
+re7-banned-footage-1-2017,Resident Evil 7: Banned Footage Vol. 1,dlc,2017-01-31,PC;PS4;Xbox One;PS5;Xbox Series X/S,first_person,RE Engine,Clancy Javis,False,,,re7-banned-footage-vol-1
+re7-banned-footage-2-2017,Resident Evil 7: Banned Footage Vol. 2,dlc,2017-02-14,PC;PS4;Xbox One;PS5;Xbox Series X/S,first_person,RE Engine,Clancy Javis;Zoe Baker,False,,,re7-banned-footage-vol-2
+re7-not-a-hero-2017,Resident Evil 7: Not a Hero,dlc,2017-12-12,PC;PS4;Xbox One;PS5;Xbox Series X/S,first_person,RE Engine,Chris Redfield,False,,,re7-not-a-hero
+re7-end-of-zoe-2017,Resident Evil 7: End of Zoe,dlc,2017-12-12,PC;PS4;Xbox One;PS5;Xbox Series X/S,first_person,RE Engine,Joe Baker,False,,,re7-end-of-zoe
+re7-gold-2017,Resident Evil 7: Biohazard Gold Edition,remaster,2017-12-12,PC;PS4;Xbox One;PS5;Xbox Series X/S;Nintendo Switch 2,first_person,RE Engine,Ethan Winters;Chris Redfield;Joe Baker,False,418370,,resident-evil-7-gold-edition
+re2-remake-2019,Resident Evil 2 (2019 Remake),remake,2019-01-25,PC;PS4;Xbox One;PS5;Xbox Series X/S;Nintendo Switch (Cloud);iOS;macOS,over_the_shoulder,RE Engine,Leon S. Kennedy;Claire Redfield,True,883710,Q20856847,resident-evil-2-2019
+re2-ghost-survivors-2019,Resident Evil 2: The Ghost Survivors,dlc,2019-02-15,PC;PS4;Xbox One;PS5;Xbox Series X/S,over_the_shoulder,RE Engine,Robert Kendo;Katherine Warren;Ghost;Daniel Cortini,False,,,re2-the-ghost-survivors
+re-triple-pack-2019,Resident Evil Triple Pack,collection,2019-10-29,Nintendo Switch,over_the_shoulder,MT Framework,Leon S. Kennedy;Chris Redfield;Sheva Alomar;Ada Wong,False,,,resident-evil-triple-pack
+re3-remake-2020,Resident Evil 3 (2020 Remake),remake,2020-04-03,PC;PS4;Xbox One;PS5;Xbox Series X/S;Nintendo Switch (Cloud);iOS;macOS,over_the_shoulder,RE Engine,Jill Valentine;Carlos Oliveira,True,952060,Q78069473,resident-evil-3-2020
+re-resistance-2020,Resident Evil: Resistance,spin-off,2020-04-03,PC;PS4;Xbox One,over_the_shoulder,RE Engine,Samuel Jordan;January Van Sant;Valerie Harmon,False,952070,Q78073688,resident-evil-resistance
+re-village-2021,Resident Evil Village,mainline,2021-05-07,PC;PS4;PS5;Xbox One;Xbox Series X/S;Stadia;Nintendo Switch (Cloud);Nintendo Switch 2;iOS;macOS,first_person,RE Engine,Ethan Winters;Chris Redfield,False,1196590,Q96216521,resident-evil-village
+re4-vr-quest-2021,Resident Evil 4 VR,vr,2021-10-21,Meta Quest 2,first_person,Unreal Engine 4,Leon S. Kennedy,False,,Q106512056,resident-evil-4-vr
+re-reverse-2022,Resident Evil Re:Verse,spin-off,2022-10-28,PC;PS4;Xbox One,over_the_shoulder,RE Engine,Leon S. Kennedy;Chris Redfield;Jill Valentine;Claire Redfield,False,1236300,Q105044530,resident-evil-re-verse
+re-village-winters-dlc-2022,Resident Evil Village: Winters' Expansion (Shadows of Rose),dlc,2022-10-28,PC;PS4;PS5;Xbox One;Xbox Series X/S;Nintendo Switch 2,over_the_shoulder,RE Engine,Rosemary Winters,False,1731080,,resident-evil-village-winters-expansion
+re-village-gold-2022,Resident Evil Village: Gold Edition,remaster,2022-10-28,PC;PS4;PS5;Xbox One;Xbox Series X/S;Nintendo Switch 2,first_or_third_person,RE Engine,Ethan Winters;Rosemary Winters,False,1196590,,resident-evil-village-gold-edition
+re-village-cloud-2022,Resident Evil Village Cloud,port,2022-10-28,Nintendo Switch (Cloud),first_person,RE Engine,Ethan Winters,False,,,resident-evil-village-cloud
+re2-cloud-2022,Resident Evil 2 Cloud,port,2022-11-11,Nintendo Switch (Cloud),over_the_shoulder,RE Engine,Leon S. Kennedy;Claire Redfield,False,,,resident-evil-2-cloud
+re3-cloud-2022,Resident Evil 3 Cloud,port,2022-11-18,Nintendo Switch (Cloud),over_the_shoulder,RE Engine,Jill Valentine;Carlos Oliveira,False,,,resident-evil-3-cloud
+re7-cloud-2022,Resident Evil 7: Biohazard Cloud,port,2022-12-16,Nintendo Switch (Cloud),first_person,RE Engine,Ethan Winters,False,,,resident-evil-7-cloud
+re-village-vr-2023,Resident Evil Village VR Mode,vr,2023-02-22,PS5 (PSVR2),first_person,RE Engine,Ethan Winters,False,,,resident-evil-village-vr-mode
+re4-remake-2023,Resident Evil 4 (2023 Remake),remake,2023-03-24,PC;PS4;PS5;Xbox Series X/S;iOS;iPadOS;macOS,over_the_shoulder,RE Engine,Leon S. Kennedy;Ashley Graham,True,2050650,Q112220144,resident-evil-4-remake
+re4-remake-mercenaries-2023,Resident Evil 4 (2023): The Mercenaries,dlc,2023-04-07,PC;PS4;PS5;Xbox Series X/S,over_the_shoulder,RE Engine,Leon S. Kennedy;Ada Wong;Luis Serra;Albert Wesker,False,,,re4-remake-the-mercenaries
+re4-remake-separate-ways-2023,Resident Evil 4 (2023): Separate Ways,dlc,2023-09-21,PC;PS4;PS5;Xbox Series X/S;iOS;macOS,over_the_shoulder,RE Engine,Ada Wong,False,2109300,,re4-remake-separate-ways
+re-village-apple-2023,Resident Evil Village (iOS / macOS Port),port,2023-10-30,iOS;iPadOS;macOS,first_person,RE Engine,Ethan Winters,False,,,resident-evil-village-ios
+re4-remake-vr-2023,Resident Evil 4 VR Mode,vr,2023-12-08,PS5 (PSVR2),first_person,RE Engine,Leon S. Kennedy,False,,,resident-evil-4-vr-mode-psvr2
+re4-remake-apple-2023,Resident Evil 4 (2023 Remake) (iOS / macOS Port),port,2023-12-20,iOS;iPadOS;macOS,over_the_shoulder,RE Engine,Leon S. Kennedy,True,,,resident-evil-4-remake-ios
+re4-remake-gold-2024,Resident Evil 4 Gold Edition,remaster,2024-02-09,PC;PS4;PS5;Xbox Series X/S,over_the_shoulder,RE Engine,Leon S. Kennedy;Ada Wong,True,2050650,,resident-evil-4-gold-edition
+re7-apple-2024,Resident Evil 7: Biohazard (iOS / macOS Port),port,2024-07-02,iOS;iPadOS;macOS,first_person,RE Engine,Ethan Winters,False,,,resident-evil-7-ios
+re2-remake-apple-2024,Resident Evil 2 (2019 Remake) (iOS / macOS Port),port,2024-12-10,iOS;iPadOS;macOS,over_the_shoulder,RE Engine,Leon S. Kennedy;Claire Redfield,True,,,resident-evil-2-remake-ios
+re3-remake-apple-2025,Resident Evil 3 (2020 Remake) (iOS / macOS Port),port,2025-03-18,iOS;iPadOS;macOS,over_the_shoulder,RE Engine,Jill Valentine;Carlos Oliveira,True,,,resident-evil-3-remake-ios
+re-survival-unit-2025,Resident Evil: Survival Unit,spin-off,2025-11-18,iOS;Android,strategy,Unity,Leon S. Kennedy;Claire Redfield;Jill Valentine,False,,,resident-evil-survival-unit
+re-requiem-2026,Resident Evil Requiem,mainline,2026-02-27,PC;PS5;Xbox Series X/S;Nintendo Switch 2,first_or_third_person,RE Engine,Grace Ashcroft;Leon S. Kennedy,False,3764200,Q134723648,resident-evil-requiem
+re7-switch2-2026,Resident Evil 7: Biohazard (Nintendo Switch 2 Port),port,2026-02-27,Nintendo Switch 2,first_person,RE Engine,Ethan Winters,False,,,resident-evil-7-switch-2
+re-village-switch2-2026,Resident Evil Village (Nintendo Switch 2 Port),port,2026-02-27,Nintendo Switch 2,first_person,RE Engine,Ethan Winters,False,,,resident-evil-village-switch-2
+re-requiem-lmdf-2026,Resident Evil Requiem: Leon Must Die Forever,dlc,2026-05-08,PC;PS5;Xbox Series X/S;Nintendo Switch 2,over_the_shoulder,RE Engine,Leon S. Kennedy,False,,,resident-evil-requiem-leon-must-die-forever
